@@ -1,0 +1,30 @@
+@baseUrl = http://localhost:5081
+
+### Get all users
+GET {{baseUrl}}/api/users
+
+### Get user by id
+GET {{baseUrl}}/api/users/1
+
+### Create user
+POST {{baseUrl}}/api/users
+Content-Type: application/json
+
+{
+  "name": "New User",
+  "email": "new.user@example.com",
+  "age": 28
+}
+
+### Update user
+PUT {{baseUrl}}/api/users/1
+Content-Type: application/json
+
+{
+  "name": "Updated Name",
+  "email": "updated@example.com",
+  "age": 31
+}
+
+### Delete user
+DELETE {{baseUrl}}/api/users/2
